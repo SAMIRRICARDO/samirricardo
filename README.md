@@ -153,6 +153,53 @@ Planning/reflection→ Opus         → $0.015
 Average: ~$0.000034/event across full pipeline
 ```
 
+### Career Intelligence Hub — 13-Agent RIF Pipeline
+
+The intelligence layer powering the VRAXIA WORK dashboard. A dedicated **Report Intelligence Framework (RIF)** runs 13 specialized AI agents sequentially, synthesizes their outputs into a structured `ComposedReport`, and serves a flat intelligence map to the Career OS panel in real time.
+
+```
+Weekly RIF Pipeline — 13 agents, 1 composed report
+────────────────────────────────────────────────────────────────────────
+executive-report-agent    → exec summary + KPIs
+pipeline-audit-agent      → application pipeline state
+winning-stack-agent       → tech stack match analysis
+winning-profile-agent     → careerDNA · roleAffinity · companyAffinity
+skills-gap-agent          → topSkills [{skill, level, demand}]
+root-cause-agent          → whySummary (WHY not getting interviews)
+                            topROIActions [{action, expectedGain, effort}]
+company-intelligence-agent → company aderência scoring
+interview-intelligence-agent → interview pattern analysis
+market-intelligence-agent  → market signal synthesis
+career-audit-agent         → career phase + trajectory
+learning-engine-audit-agent → learned patterns from historical data
+forecast-agent             → next-week projections
+recommendation-agent       → prioritized action list
+```
+
+#### New intelligence fields (v2.0)
+
+| Field | Source Agent | Description |
+|---|---|---|
+| `careerDNA` | winning-profile-agent | Candidate's unique professional identity string |
+| `roleAffinity[]` | winning-profile-agent | Ranked list of best-fit role types |
+| `companyAffinity[]` | winning-profile-agent | Company archetypes with highest match probability |
+| `topSkills[]` | skills-gap-agent | Skills with `level` (expert/proficient/learning) + `demand` (high/medium/low) |
+| `whySummary` | root-cause-agent | Root-cause explanation of why interviews are not converting |
+| `topROIActions[]` | root-cause-agent | Top 5 highest-ROI actions with expected gain + effort estimate |
+
+#### 4-Layer Fallback Policy
+
+Every dashboard card implements a mandatory fallback chain — no card ever shows a bare `—`:
+
+```
+1. Primary value (real data from composed report)
+2. Derived fallback (alternative field from same report section)
+3. Generic fallback (cross-section derived value)
+4. Explanatory message (why data is missing + what to do)
+```
+
+This means the dashboard is always informative — even before the first report is generated.
+
 ---
 
 ## 2 · IALEADSNOW — AI Lead Generation & Commercial Operations
@@ -302,3 +349,4 @@ If your company needs any of the following — reach out:
 *AI-native infrastructure. Built to run. Built to last.*
 
 </div>
+
