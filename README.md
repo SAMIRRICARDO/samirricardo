@@ -1,6 +1,6 @@
 # Samir Ricardo
 
-### AI Systems Engineer · AI Product Architect · Agentic Systems · AI Infrastructure
+### AI Systems Engineer · AI Product Architect · Agentic Systems AI · AI Infrastructure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samir--ricardo-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://linkedin.com/in/samir-ricardo-almeida-b23b3825b)
 [![Email](https://img.shields.io/badge/Email-eliteasamir%40gmail.com-EA4335?logo=gmail&logoColor=white&style=flat-square)](mailto:eliteasamir@gmail.com)
