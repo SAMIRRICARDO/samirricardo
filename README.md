@@ -84,7 +84,7 @@ A Next.js and TypeScript dashboard concept/application for monitoring AI-enabled
 
 **Problem addressed:** AI capabilities that run without sufficient operational visibility. The dashboard layer makes activity, status and business information easier to inspect. This repository contains the frontend; the underlying platform/runtime is maintained separately.
 
-### EvidenceRAG — Evidence-first AI validation
+###  Vraxia EvidenceRAG — Evidence-first AI validation
 
 [**Repository: evidencerag**](https://github.com/SAMIRRICARDO/evidencerag)
 
@@ -103,7 +103,7 @@ A modular Python framework for systems in which important claims must be connect
 
 **Scope honesty:** the published v0.1.0 describes an in-memory framework with lexical retrieval. Vector search, persistence, OCR, UI and built-in OpenAI/Anthropic integrations are outside that release's stated scope. The repository reports 289 passing tests.
 
-### HarnessGuard — Governance for AI coding-agent harnesses
+### Vraxia HarnessGuard — Governance for AI coding-agent harnesses
 
 [**Repository: harnessguard**](https://github.com/SAMIRRICARDO/harnessguard)
 
@@ -120,7 +120,7 @@ An offline, deterministic audit tool for inspecting the structural and behaviora
 
 The published v0.1.0 is a local CLI audit with built-in rules; it is not presented as a remote policy-management platform.
 
-### Agent Reliability Architect — Reliability and recovery for agents
+### Vraxia Agent Reliability Architect — Reliability and recovery for agents
 
 [**Repository: agent-reliability-architect**](https://github.com/SAMIRRICARDO/agent-reliability-architect)
 
@@ -172,7 +172,7 @@ A TypeScript service designed as an intelligence layer for discovering, importin
 
 ---
 
-## Engineering principles
+## Vraxia Engineering principles
 
 - **Evidence over unsupported confidence:** important claims should be traceable.
 - **Determinism where possible:** use code, rules and retrieval before expensive inference.
@@ -185,7 +185,7 @@ A TypeScript service designed as an intelligence layer for discovering, importin
 
 ---
 
-## Human RAG — organizational knowledge as infrastructure
+## Vraxia Human RAG — organizational knowledge as infrastructure
 
 Traditional RAG primarily retrieves information from documents. **Human RAG** explores a broader question: how can an organization preserve and make useful its decision patterns, practical expertise, reasoning and tacit knowledge?
 
