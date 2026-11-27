@@ -1,352 +1,253 @@
-<div align="center">
-
 # Samir Ricardo
 
-### AI Systems Engineer · Agentic Architecture · AI-First Infrastructure
+### AI Systems Engineer · AI Product Architect · Agentic Systems · AI Infrastructure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samir--ricardo-0A66C2?logo=linkedin&logoColor=white&style=flat-square)](https://linkedin.com/in/samir-ricardo-almeida-b23b3825b)
-[![Email](https://img.shields.io/badge/eliteasamir@gmail.com-EA4335?logo=gmail&logoColor=white&style=flat-square)](mailto:eliteasamir@gmail.com)
-[![VRASHOWS](https://img.shields.io/badge/VRASHOWS-Strategic%20AI%20Partner-6D28D9?style=flat-square)](mailto:contato@vrashows.com.br)
+[![Email](https://img.shields.io/badge/Email-eliteasamir%40gmail.com-EA4335?logo=gmail&logoColor=white&style=flat-square)](mailto:eliteasamir@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-SAMIRRICARDO-181717?logo=github&logoColor=white&style=flat-square)](https://github.com/SAMIRRICARDO)
 [![Book](https://img.shields.io/badge/Amazon-O%20Maior%20Ativo-FF9900?logo=amazon&logoColor=white&style=flat-square)](https://a.co/d/0dTw8I9Y)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-ialeadsnow.vercel.app-22d3ee?style=flat-square)](https://ialeadsnow.vercel.app/dashboard)
-
-</div>
 
 ---
 
-I build **production AI systems from scratch** — not wrappers around APIs, not demos, not prototypes.
+## Engineering AI systems, not just integrating models
 
-Full autonomous runtimes: multi-agent orchestration, FSM lifecycle enforcement, closed-loop self-healing observability, semantic memory, evidence-based verification, real-time dashboards, and token-cost-aware model routing. Every system below is live.
+I design and build **AI systems and products with an engineering-first approach**. My work goes beyond connecting an application to an LLM API: I focus on the architecture that makes AI useful, reliable, governable, observable and economically viable in real workflows.
 
-15 years in software engineering. AI-native infrastructure since 2022. Currently building **VRASHOWS** — a strategic AI partnership for companies that want serious AI, not slide decks.
+My areas of work include:
+
+- **Agentic systems:** specialized agents, orchestration, state machines, tools, workflows and controlled execution.
+- **Knowledge engineering:** RAG, semantic retrieval, Human RAG, organizational knowledge and decision traceability.
+- **AI reliability:** health monitoring, diagnosis, recovery policies, validation and audit trails.
+- **Evidence-first AI:** source traceability, deterministic validation, human review and verifiable outputs.
+- **AI security and governance:** behavioral controls, permissions, safety contracts and regression auditing.
+- **AI product engineering:** translating business problems into architectures, capabilities, operational interfaces and measurable outcomes.
+- **Cost-aware architecture:** model selection, deterministic preprocessing, caching, routing and token-budget discipline.
+
+> **An LLM is a component of the system — not the system itself.**
+
+I approach AI as a product and systems-engineering discipline: define the problem, design boundaries, manage state, ground outputs in evidence, validate behavior, observe operation and measure cost.
 
 ---
 
-## VRAXIA — The AI Operating System
+## VRAXIA — AI engineering ecosystem
 
-**VRAXIA** is a cognitive runtime I designed, built, and operate as a solo engineer. It is not a product demo. It is a production multi-agent OS that I use daily and continuously evolve. Every component is documented, tested, and architected to be portable across industry verticals.
+**VRAXIA** is my independent AI systems and product engineering initiative. It brings together architectures and projects that explore how to build reliable, cost-aware and enterprise-oriented AI capabilities.
 
-Three public systems. One shared cognitive core.
+The projects address different technical problems while sharing a common engineering philosophy: explicit boundaries, traceability, controlled execution, deterministic behavior where appropriate, and human oversight where required.
+
+### VRAXIA Work — Agentic workflow architecture
+
+[**Repository: vraxia-work**](https://github.com/SAMIRRICARDO/vraxia-work) · [Architecture documentation](https://github.com/SAMIRRICARDO/vraxia-work-architecture)
+
+An open-source AI agent framework for job-search workflows. It demonstrates the engineering complexity of applying agents to long-running, multi-step processes in unpredictable external interfaces.
+
+**Technical scope**
+- Multi-agent task decomposition and orchestration.
+- Finite-state workflow lifecycle and explicit transitions.
+- Multi-layer RAG/question resolution to avoid unnecessary model calls.
+- Evidence-based verification to distinguish an executed action from a confirmed outcome.
+- Structured error classification, retry and recovery strategies.
+- Cost-aware model selection and an extensible plugin architecture.
+
+**Problem addressed:** brittle automations that lose state, repeat actions blindly, fail silently or consume LLM tokens for tasks that deterministic logic and retrieval can resolve.
+
+The public architecture repository documents the design and engineering decisions. The production implementation has private components; the public architecture should not be mistaken for a publication of all proprietary runtime code.
+
+### VRAXIA Sense — Proactive AI perception
+
+[**Repository: vraxia-sense**](https://github.com/SAMIRRICARDO/vraxia-sense)
+
+A three-level event-processing layer that filters and classifies signals before passing meaningful events to an execution agent or human operator.
+
+**Technical scope**
+- Level 0: deterministic filtering with no model call.
+- Level 1: low-cost LLM triage for potentially relevant signals.
+- Level 2: deeper classification, intent and action recommendation.
+- Handoff and notification only when human attention is required.
+- Append-only event logging and cost-aware processing.
+
+**Problem addressed:** reactive operations that depend on people manually monitoring inboxes, events and business signals. The architecture reduces noise and reserves more expensive inference for events that justify it.
+
+The repository documents a commercial pilot pattern and reported pilot metrics; those figures are project-reported measurements, not universal performance guarantees.
+
+### VRAXIA System OS — AI operations interface
+
+[**Repository: vraxia-system-os**](https://github.com/SAMIRRICARDO/vraxia-system-os) · [Live dashboard](https://ialeadsnow.vercel.app/dashboard)
+
+A Next.js and TypeScript dashboard concept/application for monitoring AI-enabled commercial operations, operational indicators, agent activity and business workflows.
+
+**Technical scope**
+- Next.js App Router and TypeScript.
+- Domain-oriented modules for commercial operations, finance, analytics and agent monitoring.
+- Real-time interface patterns using Server-Sent Events.
+- Operational views for pipelines, agent activity, usage and cost indicators.
+
+**Problem addressed:** AI capabilities that run without sufficient operational visibility. The dashboard layer makes activity, status and business information easier to inspect. This repository contains the frontend; the underlying platform/runtime is maintained separately.
+
+### EvidenceRAG — Evidence-first AI validation
+
+[**Repository: evidencerag**](https://github.com/SAMIRRICARDO/evidencerag)
+
+A modular Python framework for systems in which important claims must be connected to source evidence, validated and auditable.
+
+**Technical scope**
+- Document ingestion for TXT, PDF and DOCX with page/chunk organization.
+- Claim and evidence domain models with source traceability.
+- Lexical evidence discovery.
+- Six deterministic validation rules (EV001–EV006).
+- Human review workflow: accept, edit or reject with justification.
+- Chronological audit records and JSON/PDF reporting.
+- CLI and modular interfaces for custom claim sources and LLM providers.
+
+**Problem addressed:** AI-generated statements that cannot be traced to source material or reviewed systematically.
+
+**Scope honesty:** the published v0.1.0 describes an in-memory framework with lexical retrieval. Vector search, persistence, OCR, UI and built-in OpenAI/Anthropic integrations are outside that release's stated scope. The repository reports 289 passing tests.
+
+### HarnessGuard — Governance for AI coding-agent harnesses
+
+[**Repository: harnessguard**](https://github.com/SAMIRRICARDO/harnessguard)
+
+An offline, deterministic audit tool for inspecting the structural and behavioral safety configuration of AI coding-agent environments.
+
+**Technical scope**
+- Detects missing safety instructions and undefined skill/tool references.
+- Identifies undeclared context/rule dependencies and circular skill dependencies.
+- Detects risky wildcard MCP permissions.
+- Produces findings with severity, evidence and remediation guidance.
+- Generates deterministic Markdown/JSON reports and PASS/WARN/BLOCK gates.
+
+**Problem addressed:** coding-agent environments that become less predictable or less safe as prompts, skills, tools and permissions evolve.
+
+The published v0.1.0 is a local CLI audit with built-in rules; it is not presented as a remote policy-management platform.
+
+### Agent Reliability Architect — Reliability and recovery for agents
+
+[**Repository: agent-reliability-architect**](https://github.com/SAMIRRICARDO/agent-reliability-architect)
+
+A Python framework that applies reliability-engineering patterns to AI agents through a structured health and recovery lifecycle.
+
+**Six engineering layers**
+1. Observer — collect health events and detect status changes.
+2. Diagnosis — classify likely root causes and record confidence/evidence.
+3. Policy — map diagnoses to controlled recovery decisions.
+4. Recovery — retry, switch model, restart, cooldown, circuit break or pause.
+5. Validation — inspect whether the recovery action achieved its intended outcome.
+6. Audit — append-only JSONL records for review and debugging.
+
+**Problem addressed:** silent agent degradation, timeouts and resource failures that otherwise become visible only after users are affected.
+
+**Safety model:** recovery actions run in dry-run mode by default. Actual side effects require explicit enablement. The published MVP documents in-process monitoring and local audit rather than a distributed observability platform.
+
+### VRAXIA Prospect — B2B prospect intelligence
+
+[**Repository: vraxia-prospect**](https://github.com/SAMIRRICARDO/vraxia-prospect)
+
+A TypeScript service designed as an intelligence layer for discovering, importing, validating, normalizing, deduplicating and qualifying B2B prospect data, with a planned integration to Heli CRM.
+
+**Technical scope**
+- Node.js, TypeScript, Fastify and SQLite with Drizzle ORM.
+- Input/configuration validation with Zod and structured logging with Pino.
+- Research/import records, companies, people, signals, evidence and scores.
+- Deterministic scoring based on evidence rather than trusting externally supplied scores.
+- Identity review before synchronization when a reliable canonical identifier is missing.
+- API-based CRM integration design, with idempotency and auditability as requirements.
+
+**Problem addressed:** fragmented prospect research, duplicate records, unverified contact data and weak handoff between market intelligence and the CRM.
+
+**Current scope:** the repository README identifies the foundation and persistence phase as completed, with import workflows, scoring, Heli synchronization and UI as subsequent phases. It is not described here as a finished end-to-end CRM automation product. Its core does not require an LLM API.
 
 ---
 
-## 1 · VRAXIA WORK — Autonomous Cognitive Runtime
+## How these projects fit together
 
-> **[github.com/SAMIRRICARDO/vraxia-work-system](https://github.com/SAMIRRICARDO/vraxia-work-system)**
->
-> *"Not a job bot. A multi-agent cognitive runtime that happens to apply to jobs."*
-
-The most technically comprehensive component of VRAXIA. 20+ specialized agents, a 5-layer answer resolution pipeline, real-time observability with AI self-healing, FSM lifecycle enforcement, and a live operations dashboard — all built solo in TypeScript.
-
-### Full Architecture Map
-
-```
-┌──────────────────────────────────────────────────────────────────────┐
-│                        VRAXIA WORK RUNTIME                           │
-├─────────────────────────┬────────────────────────┬───────────────────┤
-│   PERCEPTION LAYER      │   INTELLIGENCE LAYER   │   MEMORY LAYER    │
-│                         │                        │                   │
-│   OtelAgent             │   20+ AI Agents        │   CKOS (RAG)      │
-│   ├─ Metric ring buf.   │   ├─ Questionnaire     │   754 chunks      │
-│   ├─ SSE fan-out        │   ├─ ProfessionalTwins │   41 md sources   │
-│   ├─ Span/log ingest    │   ├─ HireScoreEngine   │   TF-IDF + BM25   │
-│   └─ Anomaly detection  │   ├─ ATSOptimizer      │                   │
-│                         │   ├─ ResumeAgent        │   Career Memory   │
-│   OtelSentinel          │   ├─ MatchAgent         │   Redis episodic  │
-│   ├─ reading_insight    │   ├─ SalaryAdvisor      │   pgvector LTM    │
-│   ├─ picking_action     │   ├─ InterviewCoach     │                   │
-│   ├─ executing          │   ├─ NetworkingAgent    │   CandidateKB     │
-│   └─ resolved/failed    │   ├─ ProfileGapAnalyzer │   Skill normaliz. │
-│                         │   ├─ LearningAgent      │   Gap detection   │
-│   SenseBridge           │   ├─ TwinSelector       │                   │
-│   Incident lifecycle    │   ├─ RequirementsAgent  │                   │
-│                         │   ├─ ProfileOptimizer   │                   │
-├─────────────────────────┤   ├─ ProfileAutoUpdater │                   │
-│   EXECUTION LAYER       │   ├─ StatusTracker      │                   │
-│                         │   └─ ATSAgent           ├───────────────────┤
-│   ApplicationStateMach. │                         │   MARKETPLACE     │
-│   18 lifecycle states   │   ChatOrchestrator      │                   │
-│   17 error categories   │   Intent classification │   Plugin API      │
-│                         │   9 intent domains      │   CoverLetter     │
-│   ApplicationTruthEng.  │                         │   LinkedInOptim.  │
-│   Multi-source evidence ├────────────────────────┤   HeadhunterScript│
-│   Confidence scoring    │   ORCHESTRATION LAYER  │   StartupRadar    │
-│                         │                        │   EquityCalc.     │
-│   EvidenceCollector     │   Scheduler + DAG      │   VisaFilter      │
-│   RetryEngine (17 cat.) │   Daily automation     │                   │
-│   ValidationEngine      │   Telegram notify      │   BYOK ready      │
-│   ErrorClassifier       │   Remote dev agent     │                   │
-└─────────────────────────┴────────────────────────┴───────────────────┘
-```
-
-### Closed-Loop AI Observability — OtelSentinel
-
-The most differentiated subsystem: a **self-healing observability loop** where anomalies trigger LLM analysis (Haiku, <800 tokens), map to discrete remediation actions, execute autonomously, and broadcast every step live to the dashboard via SSE.
-
-```
-Anomaly detected (error rate, latency, queue depth)
-  │
-  ├─► SenseBridge opens incident
-  │
-  └─► OtelSentinel.triage()
-        │
-        ├─ [SSE → dashboard: reading_insight]
-        │    OtelAnalyst (Claude Haiku) analyzes snapshot + history
-        │    Returns: severity, summary, interventions[], tokensUsed
-        │
-        ├─ [SSE → dashboard: picking_action]
-        │    intervention keywords → RemediationKind mapping
-        │    restart_server | drain_cache | wait_and_recheck | alert_only
-        │
-        ├─ [SSE → dashboard: executing]
-        │    Action runs: port kill → process spawn → health check
-        │    OR: 30s wait → recheck metrics
-        │
-        └─ [SSE → dashboard: resolved / failed]
-             Incident closed + Telegram notification
-             TruthRecord written for audit
-```
-
-**No human in the loop. No polling. Dashboard robot panel updates phase by phase in real time.**
-
-### 5-Layer Answer Resolution Pipeline — QuestionnaireAgent
-
-When the system encounters a form question it has never seen, it does not call the LLM immediately. It works through a cost-optimized resolution stack:
-
-```
-Layer 1 → Cache hit            (0 tokens, <1ms)
-Layer 2 → Semantic retrieval   (CKOS: 754 chunks, TF-IDF scoring)
-Layer 3 → Database lookup      (structured candidate profile)
-Layer 4 → LLM synthesis        (Haiku, <400 tokens, JSON output)
-Layer 5 → Reasoning fallback   (Sonnet, only if Haiku fails)
-
-Result: >85% of questions resolved without LLM call
-```
-
-### FSM Lifecycle — ApplicationStateMachine
-
-18 application states. 17 error categories. Zero illegal transitions at runtime.
-
-```
-discovered → queued → starting → opening_job → opening_easy_apply
-  → uploading_resume → filling_questions → reviewing → submitting
-  → submitted → validating → confirmed ✓
-                                        ↓
-                          rejected / interview / offer / hired
-```
-
-Error categories: `DOM_ERROR · LOGIN_ERROR · CAPTCHA_ERROR · SESSION_ERROR · TIMEOUT_ERROR · ATS_ERROR · UPLOAD_ERROR · SUBMIT_ERROR · LLM_ERROR · NAVIGATION_ERROR · OAUTH_ERROR · TOKEN_ERROR · DATABASE_ERROR · API_ERROR · RATE_LIMIT_ERROR · ANTI_BOT_ERROR`
-
-Each category carries an `isRetryable` flag and configurable retry policy.
-
-### Token Cost Architecture
-
-```
-Task type          → Model        → Cost/1k tokens
-─────────────────────────────────────────────────
-Filter / classify  → Haiku        → $0.00025
-Questionnaire fill → Haiku        → $0.00025
-Observability LLM  → Haiku        → $0.00025
-Orchestration      → Sonnet       → $0.003
-Planning/reflection→ Opus         → $0.015
-
-Average: ~$0.000034/event across full pipeline
-```
-
-### Career Intelligence Hub — 13-Agent RIF Pipeline
-
-The intelligence layer powering the VRAXIA WORK dashboard. A dedicated **Report Intelligence Framework (RIF)** runs 13 specialized AI agents sequentially, synthesizes their outputs into a structured `ComposedReport`, and serves a flat intelligence map to the Career OS panel in real time.
-
-```
-Weekly RIF Pipeline — 13 agents, 1 composed report
-────────────────────────────────────────────────────────────────────────
-executive-report-agent    → exec summary + KPIs
-pipeline-audit-agent      → application pipeline state
-winning-stack-agent       → tech stack match analysis
-winning-profile-agent     → careerDNA · roleAffinity · companyAffinity
-skills-gap-agent          → topSkills [{skill, level, demand}]
-root-cause-agent          → whySummary (WHY not getting interviews)
-                            topROIActions [{action, expectedGain, effort}]
-company-intelligence-agent → company aderência scoring
-interview-intelligence-agent → interview pattern analysis
-market-intelligence-agent  → market signal synthesis
-career-audit-agent         → career phase + trajectory
-learning-engine-audit-agent → learned patterns from historical data
-forecast-agent             → next-week projections
-recommendation-agent       → prioritized action list
-```
-
-#### New intelligence fields (v2.0)
-
-| Field | Source Agent | Description |
+| Business / engineering challenge | Relevant project | Core capability |
 |---|---|---|
-| `careerDNA` | winning-profile-agent | Candidate's unique professional identity string |
-| `roleAffinity[]` | winning-profile-agent | Ranked list of best-fit role types |
-| `companyAffinity[]` | winning-profile-agent | Company archetypes with highest match probability |
-| `topSkills[]` | skills-gap-agent | Skills with `level` (expert/proficient/learning) + `demand` (high/medium/low) |
-| `whySummary` | root-cause-agent | Root-cause explanation of why interviews are not converting |
-| `topROIActions[]` | root-cause-agent | Top 5 highest-ROI actions with expected gain + effort estimate |
-
-#### 4-Layer Fallback Policy
-
-Every dashboard card implements a mandatory fallback chain — no card ever shows a bare `—`:
-
-```
-1. Primary value (real data from composed report)
-2. Derived fallback (alternative field from same report section)
-3. Generic fallback (cross-section derived value)
-4. Explanatory message (why data is missing + what to do)
-```
-
-This means the dashboard is always informative — even before the first report is generated.
+| Long-running multi-step automation | VRAXIA Work | Agents, FSM, RAG, verification and recovery |
+| Too many signals and alerts | VRAXIA Sense | Event filtering, triage and selective handoff |
+| Low visibility into AI operations | VRAXIA System OS | Operational dashboard and monitoring interface |
+| Unsupported or untraceable AI claims | EvidenceRAG | Evidence discovery, validation and audit |
+| Unsafe configuration drift in coding agents | HarnessGuard | Static behavioral and permission audits |
+| Agent failures and degraded responses | Agent Reliability Architect | Diagnosis, policy-based recovery and audit |
+| Fragmented B2B prospect research | VRAXIA Prospect | Normalization, evidence and deterministic qualification |
 
 ---
 
-## 2 · IALEADSNOW — AI Lead Generation & Commercial Operations
+## Engineering principles
 
-> **[ialeadsnow.vercel.app](https://ialeadsnow.vercel.app/dashboard)**  ·  **[github.com/SAMIRRICARDO/vraxia-system-os](https://github.com/SAMIRRICARDO/vraxia-system-os)**
->
-> *"AI-driven lead generation with real-time pipeline monitoring and autonomous outbound enrichment."*
-
-IALEADSNOW is the commercial application layer of VRAXIA — a live B2B lead intelligence platform with real-time AI agent monitoring, multi-department KPIs, and outbound operations at scale.
-
-### Platform Modules
-
-| Module | Capability |
-|---|---|
-| **Commercial** | Full B2B pipeline · deal stages · revenue projection · next-action engine |
-| **Lead Intelligence** | AI-enriched profiles · firmographic data · decision-maker mapping |
-| **Analytics** | Email performance · audience segmentation · funnel heatmaps · cohort analysis |
-| **AI Agents Monitor** | Real-time execution log · queue depth · token cost per agent · error rate |
-| **Finance** | Revenue trend · cash flow · cost-per-agent forecasting · burn tracking |
-| **HR** | Team performance · headcount planning · open roles |
-| **Billing** | Plan management · token usage · cost history per domain |
-| **APIs & Integrations** | API keys · webhook health · integration status |
-
-### Technical Stack
-
-```
-Next.js 15 (App Router) · TypeScript strict · Tailwind CSS v4
-shadcn/ui + Radix primitives · Recharts 3 · SSE real-time streams
-Vercel Edge · per-domain layout isolation · glass-morphism design system
-```
+- **Evidence over unsupported confidence:** important claims should be traceable.
+- **Determinism where possible:** use code, rules and retrieval before expensive inference.
+- **Explicit state over hidden assumptions:** workflows should make legal transitions visible.
+- **Reliability is a product feature:** detect, diagnose, recover, validate and audit.
+- **Human oversight by design:** automation should know when to stop and hand off.
+- **Cost is an architectural concern:** measure and control model usage from the beginning.
+- **Security is part of the harness:** tools, skills, permissions and instructions need boundaries.
+- **Business value before model choice:** start from the operational problem, not from a model demo.
 
 ---
 
-## 3 · VRAXIA Sense — Proactive AI Perception Layer
+## Human RAG — organizational knowledge as infrastructure
 
-> **[github.com/SAMIRRICARDO/vraxia-sense](https://github.com/SAMIRRICARDO/vraxia-sense)**
->
-> *"Traditional AI responds when you ask. VRAXIA Sense perceives before you notice."*
+Traditional RAG primarily retrieves information from documents. **Human RAG** explores a broader question: how can an organization preserve and make useful its decision patterns, practical expertise, reasoning and tacit knowledge?
 
-A three-tier event processing pipeline that sits between the external world and your AI agents. It classifies signals autonomously, eliminates noise at zero cost, and notifies humans only when action is required.
+This connects my engineering work to a broader product and business thesis: organizations lose value when essential knowledge exists only in people's heads, conversations and undocumented decisions.
 
-```
-LEVEL 0 — Deterministic filter        $0.0000/event  →  76% of events eliminated
-LEVEL 1 — Haiku triage                ~$0.00008/evt  →  binary: relevant?
-LEVEL 2 — Full LLM classification     ~$0.00030/evt  →  intent + action + handoff
-NOTIFICATION — Telegram               only on handoff=true
-```
+**Publication:** [O Maior Ativo da Sua Empresa — E Por Que Ele Está Indo Embora?](https://a.co/d/0dTw8I9Y)
 
-| Metric | Production |
-|---|---|
-| Zero-cost noise elimination | **76%** |
-| Average cost per raw event | **$0.000034** |
-| Event-to-notification latency | **~8 seconds** |
-| False positive rate | **~6%** |
-| At 1,000 events/day | **~$1.02/month** |
-
-**First pilot:** LinkedIn reply classification for B2B outbound (Waalaxy integration).
+Themes include decision capital, cognitive leakage, knowledge preservation and the use of structured organizational memory to support future decisions.
 
 ---
 
-## Architecture Portability — Any Niche, Any Industry
+## Technical foundation
 
-Every VRAXIA component is domain-agnostic by design. The abstractions are industry-neutral; only the agents' prompts and knowledge base change.
+**Languages & application engineering**  
+TypeScript · JavaScript · Python · SQL · Node.js · Fastify · Next.js · React
 
-| VRAXIA Layer | Current implementation | Portable to |
-|---|---|---|
-| OtelSentinel self-healing loop | Server anomaly remediation | FinTech fraud response · IoT fault recovery · Supply chain disruption |
-| ApplicationStateMachine (18 states) | Job application lifecycle | Loan origination · Patient onboarding · Legal case workflow · Insurance claim |
-| ApplicationTruthEngine | Multi-source evidence scoring | Contract audit · Regulatory compliance · KYC verification |
-| QuestionnaireAgent (5-layer RAG) | Candidate form answering | Customer support automation · Product configuration · Medical intake |
-| 20+ specialized agents | Hiring pipeline | Sales pipeline · Legal review · Clinical decision support · Real estate |
-| IALEADSNOW commercial modules | B2B lead generation | CRM enrichment · Partner recruitment · Account-based marketing |
-| VRAXIA Sense perception layer | LinkedIn reply classification | Email intent detection · Support ticket triage · Financial alert classification |
-| Marketplace plugin system | Career tools | SaaS feature modules · ERP extensions · White-label AI widgets |
-| BYOK multi-tenant architecture | Single operator | Enterprise SaaS · Agency platform · Reseller model |
-| ChatOrchestrator (9 intent domains) | Career OS chat | Internal knowledge bot · Sales enablement · Employee onboarding assistant |
+**AI systems**  
+Agentic architectures · Multi-agent orchestration · RAG · Human RAG · Retrieval · Prompt engineering · Tool orchestration · Model routing · Token/cost optimization
 
----
+**Reliability, governance & quality**  
+Finite State Machines · Evidence validation · Audit trails · Observability · Recovery policies · Deterministic testing · Security boundaries · CI/CD concepts
 
-## Departmental AI Coverage
+**Data & infrastructure**  
+PostgreSQL · SQLite · Redis · Docker · NGINX · Linux · Microsoft Azure · Oracle Cloud
 
-The VRAXIA OS architecture covers all major enterprise departments with dedicated agent logic. Each department is a pluggable module with its own agent, prompt, and data contract:
-
-**Sales & Commercial** — Lead scoring · pipeline automation · deal stage prediction · next-action engine · revenue forecasting
-
-**HR & Talent** — Candidate screening · interview coaching · compensation benchmarking · skills gap analysis · headcount planning
-
-**Marketing** — Email campaign intelligence · audience segmentation · funnel analysis · content optimization · outbound personalization
-
-**Finance** — Cash flow monitoring · cost-per-agent tracking · burn rate analysis · revenue trend detection · budget anomalies
-
-**Operations** — System observability · incident lifecycle · self-healing automation · SLA monitoring · process orchestration
-
-**Legal** — Document review prep · requirements extraction · compliance flagging · contract structuring assistance
-
-**Customer Success** — Intent classification · churn signal detection · support ticket triage · escalation routing
-
-**Executive** — Cross-department KPI aggregation · strategic signal monitoring · decision-support synthesis
+The stack varies by project; technologies listed here reflect the engineering areas represented across my work, not a claim that every repository uses every tool.
 
 ---
 
-## Human RAG
+## AI consulting & product engineering
 
-Traditional RAG retrieves *what was written*. Human RAG maps *how a person thinks, decides, and prioritizes* — encoding reasoning patterns, decision trees, and tacit knowledge into queryable structure that an AI agent can navigate.
+I am interested in helping companies move from isolated AI experiments to systems that solve defined operational problems.
 
-Implemented in VRAXIA OS: 8 departmental agents, 1,161 indexed skills. Implemented in CKOS: 754 chunks from 41 sources, TF-IDF retrieval with BM25-style scoring, role-aware context injection.
+Typical engagement areas include:
 
-**Publication:** [O Maior Ativo da Sua Empresa](https://a.co/d/0dTw8I9Y) — Amazon KDP · June 2026.
-First Brazilian book on Human RAG applied to organizational AI and knowledge preservation.
+- **AI opportunity and architecture assessment:** identify high-value workflows, feasibility, risks and integration paths.
+- **Agentic workflow engineering:** design bounded agents, orchestration, tools, validation and human handoffs.
+- **Knowledge and RAG systems:** structure internal knowledge, retrieval, source traceability and organizational memory.
+- **AI reliability and governance:** add observability, evaluation, recovery, auditability and security controls.
+- **AI product development:** turn an operational need into a scoped product, architecture, implementation plan and measurable outcomes.
+- **Cost and model strategy:** reduce unnecessary inference and select an architecture that fits business constraints.
 
----
-
-## Stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-ESM-339933?logo=nodedotjs&logoColor=white&style=flat-square)
-![Next.js](https://img.shields.io/badge/Next.js%2015-000000?logo=nextdotjs&logoColor=white&style=flat-square)
-![Claude](https://img.shields.io/badge/Haiku%20·%20Sonnet%20·%20Opus-D4A017?logo=anthropic&logoColor=white&style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/pgvector-4169E1?logo=postgresql&logoColor=white&style=flat-square)
-![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white&style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square)
-
-**Patterns & Principles**
-
-`Finite State Machines` · `Multi-agent orchestration` · `Closed-loop self-healing` · `Local RAG (TF-IDF + BM25)` · `SSE real-time streaming` · `BYOK multi-tenant` · `Token-cost routing` · `Evidence-based verification` · `FSM lifecycle enforcement` · `Intent classification` · `Plugin marketplace` · `Human RAG` · `Episodic memory` · `Semantic vector search` · `Proactive perception`
+The starting point is always the company's process, data, constraints and expected business result — not the assumption that every problem needs an autonomous agent.
 
 ---
 
-## What I Can Build For You
+## Professional background
 
-If your company needs any of the following — reach out:
+My work combines software engineering, cloud infrastructure, product development and business operations. This background informs how I approach AI: as a technology that must integrate with existing systems, users, processes, budgets and accountability.
 
-- **Autonomous agent systems** with full lifecycle enforcement, audit trails, and evidence capture
-- **Multi-agent orchestration** with cost-optimized model routing (Haiku → Sonnet → Opus)
-- **Production observability** with AI-powered anomaly detection and self-healing loops
-- **RAG pipelines** that encode human reasoning, not just documents
-- **Commercial AI platforms** with lead intelligence, pipeline automation, and real-time dashboards
-- **AI-first architecture** for any industry vertical — the domain changes, the architecture holds
+**VRASHOWS** is my event-production business, focused on corporate events, audiovisual solutions, equipment rental and event production. It is a separate business activity and is **not positioned as an AI systems company**.
+
+---
+
+## Connect
+
+[LinkedIn](https://linkedin.com/in/samir-ricardo-almeida-b23b3825b) · [GitHub](https://github.com/SAMIRRICARDO) · [Email](mailto:eliteasamir@gmail.com)
 
 ---
 
 <div align="center">
 
-**VRASHOWS · contato@vrashows.com.br**
-
-*AI-native infrastructure. Built to run. Built to last.*
+**AI is not just the model. It is the system, the evidence, the operation and the product around it.**
 
 </div>
-
