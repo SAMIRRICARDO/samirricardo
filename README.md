@@ -183,6 +183,103 @@ A TypeScript service designed as an intelligence layer for discovering, importin
 - **Security is part of the harness:** tools, skills, permissions and instructions need boundaries.
 - **Business value before model choice:** start from the operational problem, not from a model demo.
 
+- ## LottoIA — Machine Learning & Data Science
+
+### Visão geral
+
+Projeto de análise e experimentação de Machine Learning aplicado a dados históricos, desenvolvido para demonstrar a construção de um pipeline completo de dados e modelagem.
+
+O projeto evidencia a aplicação prática de conceitos de **Data Science e Machine Learning**, desde a preparação dos dados até treinamento, avaliação e comparação de modelos.
+
+### Evidências técnicas
+
+**Pipeline de Machine Learning**
+
+```text
+Dados históricos
+      ↓
+Data Cleaning
+      ↓
+Exploração e análise dos dados
+      ↓
+Feature Engineering
+      ↓
+Train / Validation / Test
+      ↓
+Model Training
+      ↓
+Model Evaluation
+      ↓
+Model Comparison
+      ↓
+Prediction / Inference
+```
+
+### Competências demonstradas
+
+- Preparação e tratamento de datasets.
+- Análise exploratória de dados.
+- Engenharia de atributos (*Feature Engineering*).
+- Separação estruturada entre dados de treinamento, validação e teste.
+- Construção e treinamento de modelos de Machine Learning.
+- Avaliação de modelos utilizando métricas apropriadas.
+- Comparação de diferentes abordagens de modelagem.
+- Estruturação de experimentos reproduzíveis.
+- Utilização de Python para processamento e modelagem.
+- Aplicação de conceitos estatísticos na análise dos dados.
+- Organização de pipeline de ML de ponta a ponta.
+
+### Arquitetura conceitual
+
+```text
+              DATASET
+                 │
+                 ▼
+        DATA PREPROCESSING
+                 │
+                 ▼
+       FEATURE ENGINEERING
+                 │
+                 ▼
+       TRAIN / VALIDATION / TEST
+                 │
+          ┌──────┴──────┐
+          ▼             ▼
+       MODEL A       MODEL B
+          │             │
+          └──────┬──────┘
+                 ▼
+        MODEL EVALUATION
+                 │
+                 ▼
+       MODEL COMPARISON
+                 │
+                 ▼
+            INFERENCE
+```
+
+### Machine Learning Evidence
+
+O LottoIA complementa os projetos de **AI Engineering, RAG e Agentic AI** do portfolio ao demonstrar uma dimensão diferente da engenharia de IA: a construção de pipelines de **Machine Learning orientados a dados**, incluindo preparação, experimentação, treinamento e avaliação.
+
+### Relação com Engenharia de IA
+
+O projeto demonstra a base necessária para trabalhar com sistemas de IA orientados a dados:
+
+**Dados → Features → Modelo → Avaliação → Inferência**
+
+Essa experiência complementa a abordagem utilizada nos demais projetos do portfolio:
+
+**Dados → Recuperação → Evidência → Agente → Orquestração → Validação → Recuperação de falhas → Produção**
+
+### Competências
+
+`Python` · `Machine Learning` · `Data Science` · `Feature Engineering` · `Model Training` · `Model Evaluation` · `Statistics` · `Data Processing` · `ML Pipeline`
+
+### Posicionamento
+
+**LottoIA representa a evidência de Machine Learning do portfolio**, enquanto os demais projetos demonstram especialização em RAG, Agentic AI, orquestração, confiabilidade e engenharia de sistemas de IA.
+
 ---
 
 ## Vraxia Human RAG — organizational knowledge as infrastructure
